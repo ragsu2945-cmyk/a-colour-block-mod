@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "colourblock:colour_shard" },
+    { "item": "colourblock:colour_shard" },
+    { "item": "colourblock:colour_shard" },
+    { "item": "colourblock:colour_shard" },
+    { "item": "colourblock:colour_shard" },
+    { "item": "colourblock:colour_shard" },
+    { "item": "colourblock:colour_shard" },
+    { "item": "colourblock:colour_shard" },
+    { "item": "colourblock:colour_shard" }
+  ],
+  "result": {
+    "item": "colourblock:colour_block",
+    "count": 1
+  }
+}

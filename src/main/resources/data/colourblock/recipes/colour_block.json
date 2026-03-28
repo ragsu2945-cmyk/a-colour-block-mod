@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ROY",
+    "BCW",
+    "PMA"
+  ],
+  "key": {
+    "R": { "item": "minecraft:red_dye" },
+    "O": { "item": "minecraft:orange_dye" },
+    "Y": { "item": "minecraft:yellow_dye" },
+    "B": { "item": "minecraft:blue_dye" },
+    "C": { "item": "minecraft:white_concrete" },
+    "W": { "item": "minecraft:white_dye" },
+    "P": { "item": "minecraft:purple_dye" },
+    "M": { "item": "minecraft:magenta_dye" },
+    "A": { "item": "minecraft:lime_dye" }
+  },
+  "result": {
+    "item": "colourblock:colour_block",
+    "count": 1
+  }
+}

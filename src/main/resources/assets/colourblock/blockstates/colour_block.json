@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "colour=0":  { "model": "colourblock:block/colour_block_white" },
+    "colour=1":  { "model": "colourblock:block/colour_block_orange" },
+    "colour=2":  { "model": "colourblock:block/colour_block_magenta" },
+    "colour=3":  { "model": "colourblock:block/colour_block_light_blue" },
+    "colour=4":  { "model": "colourblock:block/colour_block_yellow" },
+    "colour=5":  { "model": "colourblock:block/colour_block_lime" },
+    "colour=6":  { "model": "colourblock:block/colour_block_pink" },
+    "colour=7":  { "model": "colourblock:block/colour_block_gray" },
+    "colour=8":  { "model": "colourblock:block/colour_block_light_gray" },
+    "colour=9":  { "model": "colourblock:block/colour_block_cyan" },
+    "colour=10": { "model": "colourblock:block/colour_block_purple" },
+    "colour=11": { "model": "colourblock:block/colour_block_blue" },
+    "colour=12": { "model": "colourblock:block/colour_block_brown" },
+    "colour=13": { "model": "colourblock:block/colour_block_green" },
+    "colour=14": { "model": "colourblock:block/colour_block_red" },
+    "colour=15": { "model": "colourblock:block/colour_block_black" }
+  }
+}

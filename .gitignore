@@ -1,0 +1,13 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Cache
+.loom/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db

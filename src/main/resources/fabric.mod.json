@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "colourblock",
+  "version": "1.0.0",
+  "name": "Colour Block Mod",
+  "description": "Adds a block that changes to a random colour when right-clicked!",
+  "authors": ["ragsu"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.colourblock.ColourBlockMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.22",
+    "fabric-api": "*",
+    "minecraft": "~1.20.1"
+  }
+}

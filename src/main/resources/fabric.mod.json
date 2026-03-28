@@ -6,6 +6,8 @@
   "description": "Adds a block that changes to a random colour when right-clicked!",
   "authors": ["ragsu"],
   "environment": "*",
+  "client": "required",
+  "server": "required",
   "entrypoints": {
     "main": ["com.colourblock.ColourBlockMod"]
   },
